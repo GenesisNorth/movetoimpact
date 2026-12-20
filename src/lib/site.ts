@@ -17,6 +17,7 @@ export const whatsappLink = (text: string) =>
 export const nav = [
   { href: "/story/", label: "Our story" },
   { href: "/work/", label: "What we do" },
+  { href: "/gallery/", label: "Gallery" },
   { href: "/get-involved/", label: "Get involved" },
 ];
 
@@ -30,6 +31,8 @@ export type Edition = {
   body: string[];
   facts?: string[];
   image?: { src: string; alt: string; pos?: string };
+  /** What happened on the day, with a row of photos from the gallery. */
+  day?: { text: string; photos: string[]; album: string; label: string };
 };
 
 export const editions: Edition[] = [
@@ -95,6 +98,10 @@ export const editions: Edition[] = [
     ],
     facts: ["10 schools", "₦250,000 prizes"],
     image: { src: "/images/school.webp", alt: "Students and Move to Impact volunteers stand together outside a school in Surulere", pos: "50% 80%" },
+    day: {
+      text: "The final was on 7 May 2025, under the theme Be The Change. Finalists sat on stage with their school numbers, guest speakers held a panel, and student dance crews competed for Beat and Feet medals.",
+      photos: ["e8-029", "e8-137", "e8-123"], album: "eighth", label: "See the 8th edition photos",
+    },
   },
   {
     n: 9, year: "2026", when: "2026", place: "Ibadan", title: "Building Tomorrow, Today",
@@ -105,6 +112,10 @@ export const editions: Edition[] = [
     ],
     facts: ["6 scholarships", "200 students", "5 classroom boards"],
     image: { src: "/images/students-1400.webp", alt: "Students in yellow and pink uniforms laugh together under a canopy", pos: "60% 60%" },
+    day: {
+      text: "On 15 May 2026 we set up tents and a stage on the field at Jericho. Students competed in mathematics, spelling and debate, broke into small groups for sessions under the canopies, and went home with gift bags. Winners left with plaques and cash prizes.",
+      photos: ["e9-095", "e9-103", "e9-167"], album: "ninth", label: "See the 9th edition photos",
+    },
   },
 ];
 

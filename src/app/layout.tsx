@@ -3,6 +3,7 @@ import "@fontsource/young-serif/400.css";
 import "@fontsource-variable/work-sans";
 import "lenis/dist/lenis.css";
 import "./globals.css";
+import "./gallery.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Motion } from "@/components/Motion";

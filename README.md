@@ -9,7 +9,7 @@ Next.js, exported as a plain static site.
 ## Editing
 
 Edition stories, phone numbers, prizes and gift costs are all in `src/lib/site.ts`.
-Photos are in `public/images`. The official logo as a vector is `public/logo.svg`.
+Photos are in `public/images`. Gallery photos and their captions are listed in `src/lib/photos.json`. The official logo as a vector is `public/logo.svg`.
 
 ## Before launch
 

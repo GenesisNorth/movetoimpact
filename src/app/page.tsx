@@ -3,6 +3,7 @@ import { Hero } from "@/components/Hero";
 import { Circle } from "@/components/Circle";
 import { Programmes } from "@/components/Programmes";
 import { Prizes } from "@/components/Prizes";
+import { Reel } from "@/components/Reel";
 import { Tenth } from "@/components/Tenth";
 import { christmas } from "@/lib/site";
 
@@ -43,6 +44,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Reel />
       <Tenth />
     </>
   );

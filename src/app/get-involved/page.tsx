@@ -16,6 +16,10 @@ export default function GetInvolved() {
         <h2 data-rise className="measure">See what your gift does</h2>
         <Give />
       </section>
+      <section className="team-photo">
+        <img src="/images/gallery/e9-202-1600.webp" srcSet="/images/gallery/e9-202-640.webp 640w, /images/gallery/e9-202-1600.webp 1600w" sizes="100vw" alt="Move to Impact volunteers pose together with arms wide open" loading="lazy" />
+        <div className="wrap"><h2 data-rise>Every edition runs on volunteers. There is room for you.</h2></div>
+      </section>
       <section className="band-teal" id="contact">
         <div className="wrap section split">
           <div>
