@@ -1,0 +1,49 @@
+import { Link } from "@/components/Link";
+import { Hero } from "@/components/Hero";
+import { Circle } from "@/components/Circle";
+import { Programmes } from "@/components/Programmes";
+import { Prizes } from "@/components/Prizes";
+import { Tenth } from "@/components/Tenth";
+import { christmas } from "@/lib/site";
+
+export default function Home() {
+  return (
+    <>
+      <Hero />
+      <section className="creed wrap">
+        <h2 data-rise>We believe impact should start early, in the minds of the next generation, and it should last.</h2>
+        <div>
+          <p>Move to Impact gives back to people society too often overlooks. Handing things out is only part of it. We stay in touch with the communities we visit throughout the year.</p>
+          <p>That is why our first four editions all went to the same place.</p>
+          <Link className="more" href="/story/">Read the full story</Link>
+        </div>
+      </section>
+      <Circle />
+      <section className="wrap section">
+        <h2 data-rise className="measure">What we bring to a school</h2>
+        <Programmes />
+        <Link className="more" href="/work/">More about our work</Link>
+      </section>
+      <section className="band-teal">
+        <div className="wrap section split">
+          <div>
+            <h2 data-rise>In two years, a winner’s prize grew five times over.</h2>
+            <p>Every winner of our academic competitions takes home cash. Here is what each one received.</p>
+          </div>
+          <Prizes />
+        </div>
+      </section>
+      <section className="band-orange">
+        <div className="wrap section">
+          <h2 data-rise className="measure">Each December since 2023, we turn up unannounced.</h2>
+          <div className="xmas">
+            {christmas.map((c) => (
+              <div key={c.when}><p className="xmas-n">{c.figure}</p><h3>{c.unit}</h3><p>{c.text}</p><p className="meta">{c.when}</p></div>
+            ))}
+          </div>
+        </div>
+      </section>
+      <Tenth />
+    </>
+  );
+}

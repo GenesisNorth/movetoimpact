@@ -1,0 +1,139 @@
+/** Everything an editor is likely to change lives in this file. */
+export const site = {
+  name: "Move to Impact",
+  url: "https://example.com", // TODO: replace with the real domain before launch
+  tagline: "Building tomorrow, today.",
+  instagram: { handle: "@movetoimpactt", url: "https://www.instagram.com/movetoimpactt/" },
+  phones: [
+    { label: "0705 698 1398", tel: "+2347056981398" },
+    { label: "0813 910 0549", tel: "+2348139100549" },
+  ],
+  whatsapp: "2347056981398",
+};
+
+export const whatsappLink = (text: string) =>
+  `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;
+
+export const nav = [
+  { href: "/story/", label: "Our story" },
+  { href: "/work/", label: "What we do" },
+  { href: "/get-involved/", label: "Get involved" },
+];
+
+export type Edition = {
+  n: number;
+  year: string;
+  when: string;
+  place: string;
+  title: string;
+  short: string;
+  body: string[];
+  facts?: string[];
+  image?: { src: string; alt: string; pos?: string };
+};
+
+export const editions: Edition[] = [
+  {
+    n: 1, year: "2018", when: "April 2018", place: "Ajegunle, Lagos", title: "Dreams from the Slum",
+    short: "We found a community’s page on social media and went to meet them, with school materials, food, clothing and hope.",
+    body: [
+      "Our first project began with a social media page. The team came across the Ajegunle community online, then went there in person.",
+      "We brought educational materials, food and clothing. The theme was Dreams from the Slum.",
+    ],
+    image: { src: "/images/supplies.webp", alt: "Cartons of food and bags of supplies stacked behind a van" },
+  },
+  {
+    n: 2, year: "2019", when: "April 2019", place: "Ajegunle, Lagos", title: "We went back",
+    short: "Same community, on purpose. A bigger team, and more to share.",
+    body: ["A year later we returned to the same community, and we did it on purpose. This time we came with a bigger team and more materials to share."],
+  },
+  {
+    n: 3, year: "2020", when: "2020", place: "Ajegunle, Lagos", title: "Through the pandemic",
+    short: "While much of the world stopped, a small team took precautions and returned.",
+    body: ["COVID-19 halted many initiatives. We took precautions and returned to the same community to offer hope in a hard year, small as we were."],
+  },
+  {
+    n: 4, year: "2021", when: "2021", place: "Ajegunle, Lagos", title: "The first career talk",
+    short: "Pens, notebooks and flasks, and a conversation about what comes after school.",
+    body: ["We returned with pens, notebooks and flasks. We also held a career talk, so students could picture what comes after school."],
+    image: { src: "/images/panelist.webp", alt: "A panellist listens to a question, microphone in hand" },
+  },
+  {
+    n: 5, year: "2022", when: "2022", place: "Lagos", title: "Young mothers, too",
+    short: "We widened the circle to women whose education had stopped for want of funding or encouragement.",
+    body: [
+      "For our fifth edition we celebrated in grand style, and widened the circle.",
+      "Alongside the school children we focused on young mothers: women who would have gone further in their education but lacked the motivation or the funding, and who needed help to provide for themselves and their children.",
+    ],
+  },
+  {
+    n: 6, year: "2023", when: "16 March 2023", place: "Obanikoro, Lagos", title: "Developing Your Talent",
+    short: "A whole school for a whole day. Five scholarships, and our first spelling bee, debate and spoken word stage.",
+    body: [
+      "We chose one high school in Obanikoro and worked with all of it, on the theme Developing Your Talent.",
+      "Together with the school we funded scholarships, donated educational materials and extra facilities, and hosted a spelling bee, a debate and a spoken word event. Every participant went home with a certificate.",
+    ],
+    facts: ["5 scholarships", "₦50,000 prizes"],
+    image: { src: "/images/speaker.webp", alt: "A student speaks into a microphone on the sixth edition stage", pos: "40% 50%" },
+  },
+  {
+    n: 7, year: "2024", when: "April 2024", place: "Lagos", title: "The landmark edition",
+    short: "Academics in one room, soap making, juice making and tie-dye in the next.",
+    body: [
+      "The seventh edition went beyond academics. Professionals taught students soap making, juice making and tie-dye, and a creative segment invited anyone with a talent to show it on the spot.",
+      "There was a spelling bee, a debate and a mathematics competition. We funded three scholarships and left the school with a public address system of its own.",
+    ],
+    facts: ["3 scholarships", "₦100,000 prizes", "1 public address system"],
+    image: { src: "/images/host-1400.webp", alt: "A Move to Impact host dances in a school courtyard while students watch", pos: "50% 60%" },
+  },
+  {
+    n: 8, year: "2025", when: "May 2025", place: "Surulere, Lagos", title: "Ten schools, one final",
+    short: "We grew from one school to ten, with the final held at Surulere Girls Secondary School.",
+    body: [
+      "Our breakout year. We expanded to ten secondary schools and held the final at Surulere Girls Secondary School.",
+      "Speakers from the creative industries led the sessions. Winners of the spelling bee, debate and mathematics competitions took home cash prizes and plaques, and we partnered with Beat and Feet on a dance contest.",
+    ],
+    facts: ["10 schools", "₦250,000 prizes"],
+    image: { src: "/images/school.webp", alt: "Students and Move to Impact volunteers stand together outside a school in Surulere", pos: "50% 80%" },
+  },
+  {
+    n: 9, year: "2026", when: "2026", place: "Ibadan", title: "Building Tomorrow, Today",
+    short: "Jericho High School, Ibadan: six scholarships, materials for 200 students and a year of staying in touch.",
+    body: [
+      "The ninth edition was planned around Jericho High School in Ibadan, with panel sessions led by the Onakwe Educational Foundation.",
+      "The goals: scholarships for six students, learning materials for 200, three academic competitions, five renovated classroom whiteboards, and contact with the school for a full year afterwards.",
+    ],
+    facts: ["6 scholarships", "200 students", "5 classroom boards"],
+    image: { src: "/images/students-1400.webp", alt: "Students in yellow and pink uniforms laugh together under a canopy", pos: "60% 60%" },
+  },
+];
+
+export const tenth = {
+  n: 10, year: "10", when: "Next", title: "The tenth edition",
+  short: "This place in the circle is still open. It belongs to whoever helps us make it happen.",
+};
+
+export const christmas = [
+  { when: "21 December 2023", figure: "5", unit: "new mothers", text: "In Araromi, Ajegunle, we gave five new mothers baskets of diapers, wipes and baby clothes. Many others received cash gifts. One woman told us she had always watched other people be surprised like this. It was her first time." },
+  { when: "30 December 2024", figure: "25+", unit: "vehicles fuelled", text: "We stood at an MRS filling station and bought fuel for the motorists who happened to drive in." },
+  { when: "23 December 2025", figure: "70+", unit: "people given gas", text: "We did it again at a gas station, paying for the people who came in that day." },
+];
+
+export const programmes = [
+  { title: "Scholarships", text: "We pay academic bills for students who would struggle to stay in school without help. Five in 2023, three more in 2024, and six in the plan for Ibadan.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
+  { title: "Competitions", text: "Spelling bee, debate and mathematics, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
+  { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/panelist.webp", alt: "A panellist listens to a question, microphone in hand" } },
+  { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and food and clothing where they are needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
+  { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school.webp", alt: "Students and volunteers stand together outside a school" } },
+];
+
+export const prizes = [
+  { year: "2023", amount: 50000 },
+  { year: "2024", amount: 100000 },
+  { year: "2025", amount: 250000 },
+];
+
+/** Unit costs taken from the ninth edition budget. */
+export const costs = { kit: 3500, kitTarget: 200, scholarship: 250000, scholarshipTarget: 6, project: 500000 };
+
+export const naira = (n: number) => "₦" + n.toLocaleString("en-NG");
