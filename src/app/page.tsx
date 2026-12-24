@@ -5,6 +5,8 @@ import { Programmes } from "@/components/Programmes";
 import { Prizes } from "@/components/Prizes";
 import { Reel } from "@/components/Reel";
 import { Tenth } from "@/components/Tenth";
+import { Impact } from "@/components/Impact";
+import { Founder } from "@/components/Founder";
 import { christmas } from "@/lib/site";
 
 export default function Home() {
@@ -19,6 +21,7 @@ export default function Home() {
           <Link className="more" href="/story/">Read the full story</Link>
         </div>
       </section>
+      <Impact />
       <Circle />
       <section className="wrap section">
         <h2 data-rise className="measure">What we bring to a school</h2>
@@ -45,6 +48,7 @@ export default function Home() {
         </div>
       </section>
       <Reel />
+      <Founder />
       <Tenth />
     </>
   );

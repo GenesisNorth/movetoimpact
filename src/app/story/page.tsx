@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Tenth } from "@/components/Tenth";
 import { Ring } from "@/components/Ring";
 import { Strip } from "@/components/Strip";
+import { Founder } from "@/components/Founder";
 import { pick } from "@/lib/gallery";
 import { christmas, editions } from "@/lib/site";
 
@@ -17,6 +18,7 @@ export default function Story() {
           <p>In April 2018 our team found the Ajegunle community online, and went. We have been going ever since.</p>
         </div>
       </section>
+      <Founder full />
       <div className="chapters wrap">
         {editions.map((e) => (
           <article key={e.n} id={`edition-${e.n}`} className={e.image ? "has-img" : ""}>

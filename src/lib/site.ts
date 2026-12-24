@@ -97,7 +97,7 @@ export const editions: Edition[] = [
       "Speakers from the creative industries led the sessions. Winners of the spelling bee, debate and mathematics competitions took home cash prizes and plaques, and we partnered with Beat and Feet on a dance contest.",
     ],
     facts: ["10 schools", "₦250,000 prizes"],
-    image: { src: "/images/school.webp", alt: "Students and Move to Impact volunteers stand together outside a school in Surulere", pos: "50% 80%" },
+    image: { src: "/images/winners-1400.webp", alt: "The winning crew of the inter-school dance contest hold up their ₦100,000 prize cheque on stage", pos: "50% 50%" },
     day: {
       text: "The final was on 7 May 2025, under the theme Be The Change. Finalists sat on stage with their school numbers, guest speakers held a panel, and student dance crews competed for Beat and Feet medals.",
       photos: ["e8-029", "e8-137", "e8-123"], album: "eighth", label: "See the 8th edition photos",
@@ -130,9 +130,30 @@ export const christmas = [
   { when: "23 December 2025", figure: "70+", unit: "people given gas", text: "We did it again at a gas station, paying for the people who came in that day." },
 ];
 
+/** Running totals for the impact band. Update them as they grow. */
+export const impact = [
+  { figure: 9, suffix: "", unit: "editions", note: "Every year since 2018" },
+  { figure: 30, suffix: "+", unit: "scholarships", note: "Since 2023" },
+  { figure: 10, suffix: "+", unit: "mothers supported", note: "Since 2023" },
+  { figure: 10, suffix: "+", unit: "family Christmas boxes", note: "Delivered each December" },
+];
+
+export const founder = {
+  name: "Oyebanjo Ayomidipupo",
+  role: "Founder and Convener",
+  image: { src: "/images/founder-928.webp", small: "/images/founder-640.webp", alt: "Oyebanjo Ayomidipupo, smiling, in a white embroidered kaftan" },
+  intro: "Oyebanjo Ayomidipupo is a visionary leader, marketing and brand strategist, youth development advocate, and community builder committed to empowering young people, developing talent, and creating meaningful social impact.",
+  bio: [
+    "He is the Convener of Move to Impact and The Agenda, platforms focused on youth development, leadership, collaboration, talent discovery, and creative excellence. Through these initiatives, he creates opportunities for young people to learn, connect, express themselves, and grow.",
+    "A graduate of the University of Lagos and a Master’s degree holder, Ayomidipupo has built experience across marketing, brands and communications, as well as talent development, business development, entertainment consulting, and event management.",
+    "His professional work involves developing and executing marketing and brand strategies, strengthening communications, and helping organisations connect meaningfully with their audiences. Beyond his professional career, he is passionate about mentorship, education, leadership development, and building communities that create opportunities for young people.",
+    "Through his work and initiatives, Ayomidipupo continues to build people, nurture talent, foster collaboration, and drive meaningful and lasting social impact.",
+  ],
+};
+
 export const programmes = [
-  { title: "Scholarships", text: "We pay academic bills for students who would struggle to stay in school without help. Five in 2023, three more in 2024, and six in the plan for Ibadan.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
-  { title: "Competitions", text: "Spelling bee, debate and mathematics, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
+  { title: "Scholarships", text: "We pay academic bills for students who would struggle to stay in school without help. More than 30 since 2023, and we are still counting.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
+  { title: "Competitions", text: "Spelling bee, debate, mathematics and essay writing, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
   { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/panelist.webp", alt: "A panellist listens to a question, microphone in hand" } },
   { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and food and clothing where they are needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
   { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school.webp", alt: "Students and volunteers stand together outside a school" } },

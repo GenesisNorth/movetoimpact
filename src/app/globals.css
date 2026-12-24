@@ -127,6 +127,25 @@ button, input, textarea { font: inherit; color: inherit; }
 .xmas > div { display: grid; gap: 12px; align-content: start; }
 .xmas-n { font: 400 clamp(5rem, 12vw, 12rem)/.95 var(--display); letter-spacing: -.04em; } .xmas p:not(.xmas-n) { max-width: 38ch; }
 
+/* Impact totals */
+.impact { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(28px, 3.5vw, 56px); margin-top: clamp(48px, 6vw, 96px); }
+.impact li { display: grid; gap: 10px; align-content: start; padding-top: 22px; border-top: 2px solid rgb(255 255 255 / .25); }
+.impact-n { font: 400 clamp(4.2rem, 8.5vw, 8.5rem)/.95 var(--display); letter-spacing: -.04em; color: var(--teal); white-space: nowrap; }
+.impact-n b { font-weight: inherit; font-variant-numeric: tabular-nums; } .impact li:nth-child(even) .impact-n { color: var(--orange); }
+.impact h3 { font-size: clamp(1.3rem, 1.8vw, 1.7rem); } .impact .meta { opacity: .75; }
+
+/* Founder */
+.founder { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(40px, 7vw, 128px); align-items: center; }
+.founder-pic { position: relative; margin: 0; }
+.founder-arch { aspect-ratio: 3 / 4; border-radius: 999px 999px 28px 28px; overflow: hidden; background: var(--teal); }
+.founder-arch img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.founder-dot { position: absolute; top: -4%; right: -5%; width: 24%; aspect-ratio: 1; border-radius: 50%; background: var(--orange); animation: bob 6s ease-in-out infinite; }
+.founder-text { display: grid; gap: 20px; justify-items: start; } .founder-text > p:not(.meta) { max-width: 58ch; } .founder-text .meta { color: var(--ember); }
+.founder-text h2 { font-size: clamp(2.4rem, 5vw, 4.6rem); }
+.founder-intro { font: 400 clamp(1.3rem, 2vw, 1.75rem)/1.35 var(--display); letter-spacing: -.01em; }
+.founder-full { align-items: start; } .founder-full .founder-pic { position: sticky; top: 110px; }
+@keyframes bob { 50% { transform: translateY(-14px) scale(1.04); } }
+
 /* The tenth */
 .tenth { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 6vw; padding: clamp(80px, 10vw, 150px) var(--gut); overflow: hidden; }
 .tenth .ring { width: min(100%, 560px); margin-inline: auto; } .tenth > div { display: grid; gap: 26px; } .tenth p { max-width: 44ch; font-size: 1.15rem; }
@@ -203,6 +222,8 @@ main:has(> .band-teal:last-child) + .footer { background: #fff; }
   .prog-stage { display: none; } .prog article img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 16px; margin-top: 8px; } .prog article[data-on=true] h3 { transform: none; }
   .prizes { --m: 37vw; }
   .xmas, .steps { grid-template-columns: minmax(0, 1fr); } .xmas { gap: 56px; }
+  .impact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 20px; } .impact-n { font-size: clamp(3.4rem, 16vw, 5rem); }
+  .founder { grid-template-columns: minmax(0, 1fr); } .founder-pic { width: min(100%, 420px); } .founder-full .founder-pic { position: relative; top: 0; }
   .lead-ring { width: 104vw; right: -42vw; top: 18%; } .lead { min-height: 92svh; }
   .chapters .chapter-text, .chapters article:nth-child(even) .chapter-text, .chapters .chapter-img, .chapters article:nth-child(even) .chapter-img { grid-column: 1 / -1; grid-row: auto; }
   .chapter-img { margin-top: 36px; } .chapters article:nth-child(even) .chapter-year { text-align: left; } .chapter-year { font-size: 30vw; }
