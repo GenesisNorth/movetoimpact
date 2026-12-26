@@ -23,8 +23,8 @@ export function Tenth() {
         <h2 data-rise>The tenth place in the circle is yours.</h2>
         <p>Sponsor a student, bring your skills for a day, or put your school forward. Tell us what you can do and we will find the place for it.</p>
         <div className="row">
-          <Link className="btn btn-o" href="/get-involved/">Get involved</Link>
-          <Link className="btn btn-line" href="/get-involved/#give">See what a gift does</Link>
+          <Link className="btn btn-o" href="/ten/">See the @10 plan</Link>
+          <Link className="btn btn-line" href="/get-involved/">Get involved</Link>
         </div>
       </div>
     </section>

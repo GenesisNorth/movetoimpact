@@ -18,6 +18,7 @@ export const nav = [
   { href: "/story/", label: "Our story" },
   { href: "/work/", label: "What we do" },
   { href: "/gallery/", label: "Gallery" },
+  { href: "/ten/", label: "MTI @ 10" },
   { href: "/get-involved/", label: "Get involved" },
 ];
 
@@ -169,3 +170,42 @@ export const prizes = [
 export const costs = { kit: 3500, kitTarget: 200, scholarship: 250000, scholarshipTarget: 6, project: 500000 };
 
 export const naira = (n: number) => "₦" + n.toLocaleString("en-NG");
+
+/** Move to Impact @ 10: the 2027 anniversary plan. */
+export const anniversary = {
+  title: "10 years. 10 states. One mission.",
+  theme: "A decade of impact, a future of possibilities.",
+  period: "February to October 2027",
+  /** One secondary school in each. `state` matches a name in nigeria.ts; `pin` is the town, in map units. */
+  locations: [
+    { n: 1, state: "FCT Abuja", label: "Abuja", place: "Federal Capital Territory", major: true, pin: [392.6, 406.3] },
+    { n: 2, state: "Niger", label: "Niger", place: "Niger State", major: false },
+    { n: 3, state: "Nasarawa", label: "Nasarawa", place: "Nasarawa State", major: false },
+    { n: 4, state: "Rivers", label: "Port Harcourt", place: "Rivers State", major: true, pin: [363.5, 766.2] },
+    { n: 5, state: "Bayelsa", label: "Bayelsa", place: "Bayelsa State", major: false },
+    { n: 6, state: "Akwa Ibom", label: "Akwa Ibom", place: "Akwa Ibom State", major: false },
+    { n: 7, state: "Osun", label: "Osun", place: "Osun State", major: true },
+    { n: 8, state: "Lagos", label: "Lagos", place: "Lagos State", major: false },
+    { n: 9, state: "Ekiti", label: "Ekiti", place: "Ekiti State", major: false },
+    { n: 10, state: "Ondo", label: "Ondo", place: "Ondo State", major: false },
+  ] as { n: number; state: string; label: string; place: string; major: boolean; pin?: [number, number] }[],
+  /** Where our first nine years took us. */
+  past: ["Lagos", "Oyo", "Ogun"],
+  shoesPerSchool: 100,
+  shoePrice: 10000,
+  prizes: {
+    major: [
+      { title: "Spelling bee", places: [200000, 100000, 50000] },
+      { title: "Mathematics", places: [200000, 100000, 50000] },
+      { title: "Essay", places: [200000] },
+    ],
+    other: { title: "Essay", places: [200000] },
+  },
+  budget: [
+    { label: "1,000 pairs of school shoes and sandals", note: "₦10,000 a pair", amount: 10000000 },
+    { label: "Essay prizes", note: "10 locations", amount: 2000000 },
+    { label: "Spelling bee prizes", note: "3 locations", amount: 1050000 },
+    { label: "Mathematics prizes", note: "3 locations", amount: 1050000 },
+  ],
+  phases: ["Planning", "Fundraising", "Choosing the schools", "Building partnerships", "Ten school visits", "Documenting it all"],
+};
