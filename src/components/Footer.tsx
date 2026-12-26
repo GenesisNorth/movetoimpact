@@ -16,7 +16,7 @@ export function Footer() {
         </div>
       </div>
       <div className="wrap"><Logo mono className="footer-logo" /></div>
-      <div className="wrap footer-end"><p>© {new Date().getFullYear()} Move to Impact™</p><p>Lagos and Ibadan, Nigeria</p></div>
+      <div className="wrap footer-end"><p>© {new Date().getFullYear()} Move to Impact™</p><p>Lagos, Nigeria</p></div>
     </footer>
   );
 }
