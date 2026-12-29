@@ -2,12 +2,12 @@
 import { useState } from "react";
 import { costs, naira, whatsappLink } from "@/lib/site";
 
-const MIN = 10_000;
-const presets = [MIN, 35000, 100000, 250000, 700000];
+const MIN = costs.kit;
+const presets = [10_000, 20_000, 50_000, 100_000, 500_000];
 const MAX = 100_000_000;
 
 export function Give() {
-  const [amount, setAmount] = useState(35000);
+  const [amount, setAmount] = useState(2 * MIN);
   const kits = Math.floor(amount / costs.kit);
   const lit = Math.min(kits, costs.kitTarget);
   const sch = Math.floor(amount / costs.scholarship);
@@ -37,10 +37,10 @@ export function Give() {
         </div>
         <p className="give-say" aria-live="polite">
           {kits === 0
-            ? <>{naira(costs.kit)} covers learning materials for one student.</>
-            : <><strong>{kits.toLocaleString("en-NG")} {kits === 1 ? "student" : "students"}</strong> with books, notebooks and writing pads, or <strong>{sch >= 1 ? `${sch.toLocaleString("en-NG")} full ${sch === 1 ? "scholarship" : "scholarships"}` : `${Math.max(pct, 1)}% of a scholarship`}</strong>.</>}
+            ? <>{naira(costs.kit)} supports one child.</>
+            : <><strong>{kits.toLocaleString("en-NG")} {kits === 1 ? "child" : "children"}</strong> supported with books, notebooks and writing pads, or <strong>{sch >= 1 ? `${sch.toLocaleString("en-NG")} full ${sch === 1 ? "scholarship" : "scholarships"}` : `${Math.max(pct, 1)}% of a scholarship`}</strong>.</>}
         </p>
-        <p className="small">Each dot is one of the 200 students in our ninth edition plan. Costs come from that budget: {naira(costs.kit)} for a student’s materials and {naira(costs.scholarship)} for a scholarship.</p>
+        <p className="small">Each dot is one child. Every {naira(costs.kit)} supports one child, so {naira(2 * costs.kit)} supports two, and so on. A full scholarship costs {naira(costs.scholarship)}.</p>
       </div>
     </div>
   );

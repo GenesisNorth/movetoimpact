@@ -31,8 +31,8 @@ export default function Home() {
       <section className="band-teal">
         <div className="wrap section split">
           <div>
-            <h2 data-rise>In two years, a winner’s prize grew five times over.</h2>
-            <p>Every winner of our academic competitions takes home cash. Here is what each one received.</p>
+            <h2 data-rise>In two years, our prize money grew five times over.</h2>
+            <p>Every winner of our academic competitions takes home cash. Here is the total we gave out in prizes each year, shared among the winners.</p>
           </div>
           <Prizes />
         </div>

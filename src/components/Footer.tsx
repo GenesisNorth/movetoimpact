@@ -12,6 +12,7 @@ export function Footer() {
         </nav>
         <div className="footer-contact">
           {site.phones.map((p) => <a key={p.tel} href={`tel:${p.tel}`}>{p.label}</a>)}
+          <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.instagram.url} target="_blank" rel="noreferrer">Instagram {site.instagram.handle}</a>
         </div>
       </div>

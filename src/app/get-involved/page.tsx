@@ -24,9 +24,10 @@ export default function GetInvolved() {
         <div className="wrap section split">
           <div>
             <h2 data-rise>Give your time, your stage or your school.</h2>
-            <p>We need volunteers, speakers, sponsors and schools. Write to us here, or call and speak to the team.</p>
+            <p>We need volunteers, speakers, sponsors and schools. Write to us here, email us, or call and speak to the team.</p>
             <ul className="lines">
               {site.phones.map((p) => <li key={p.tel}><a href={`tel:${p.tel}`}>{p.label}</a></li>)}
+              <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><a href={site.instagram.url} target="_blank" rel="noreferrer">{site.instagram.handle}</a></li>
             </ul>
           </div>

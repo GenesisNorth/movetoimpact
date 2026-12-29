@@ -9,6 +9,7 @@ export const site = {
     { label: "0813 910 0549", tel: "+2348139100549" },
   ],
   whatsapp: "2347056981398",
+  email: "oyebanjobosola@gmail.com",
 };
 
 export const whatsappLink = (text: string) =>
@@ -39,12 +40,12 @@ export type Edition = {
 export const editions: Edition[] = [
   {
     n: 1, year: "2018", when: "April 2018", place: "Ajegunle, Lagos", title: "Dreams from the Slum",
-    short: "We found a community’s page on social media and went to meet them, with school materials, food, clothing and hope.",
+    short: "We found a community’s page on social media and went to meet them, with school materials, clothing and hope.",
     body: [
       "Our first project began with a social media page. The team came across the Ajegunle community online, then went there in person.",
-      "We brought educational materials, food and clothing. The theme was Dreams from the Slum.",
+      "We brought educational materials and clothing. The theme was Dreams from the Slum.",
     ],
-    image: { src: "/images/supplies.webp", alt: "Cartons of food and bags of supplies stacked behind a van" },
+    image: { src: "/images/supplies.webp", alt: "Cartons and bags of supplies stacked behind a van" },
   },
   {
     n: 2, year: "2019", when: "April 2019", place: "Ajegunle, Lagos", title: "We went back",
@@ -156,7 +157,7 @@ export const programmes = [
   { title: "Scholarships", text: "We pay academic bills for students who would struggle to stay in school without help. More than 30 since 2023, and we are still counting.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
   { title: "Competitions", text: "Spelling bee, debate, mathematics and essay writing, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
   { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/panelist.webp", alt: "A panellist listens to a question, microphone in hand" } },
-  { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and food and clothing where they are needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
+  { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and clothing where it is needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
   { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school.webp", alt: "Students and volunteers stand together outside a school" } },
 ];
 
@@ -166,8 +167,8 @@ export const prizes = [
   { year: "2025", amount: 250000 },
 ];
 
-/** Unit costs taken from the ninth edition budget. */
-export const costs = { kit: 3500, kitTarget: 200, scholarship: 250000, scholarshipTarget: 6, project: 500000 };
+/** What a gift supports. `kit` is the gift that covers one child; the scholarship figure comes from the ninth edition budget. */
+export const costs = { kit: 10000, kitTarget: 200, scholarship: 250000, scholarshipTarget: 6, project: 500000 };
 
 export const naira = (n: number) => "₦" + n.toLocaleString("en-NG");
 
