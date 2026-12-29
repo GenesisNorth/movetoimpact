@@ -99,7 +99,7 @@ export const editions: Edition[] = [
       "Speakers from the creative industries led the sessions. Winners of the spelling bee, debate and mathematics competitions took home cash prizes and plaques, and we partnered with Beat and Feet on a dance contest.",
     ],
     facts: ["10 schools", "₦1,350,000 in prizes"],
-    image: { src: "/images/winners-1400.webp", alt: "The winning crew of the inter-school dance contest hold up their ₦100,000 prize cheque on stage", pos: "50% 50%" },
+    image: { src: "/images/gift-1400.webp", alt: "The spelling bee winner holds her plaque and gift with her teachers, behind a ₦250,000 Move to Impact prize cheque", pos: "45% 60%" },
     day: {
       text: "The final was on 7 May 2025, under the theme Be The Change. Finalists sat on stage with their school numbers, guest speakers held a panel, and student dance crews competed for Beat and Feet medals.",
       photos: ["e8-029", "e8-137", "e8-123"], album: "eighth", label: "See the 8th edition photos",
