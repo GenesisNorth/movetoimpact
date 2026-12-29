@@ -1,5 +1,5 @@
 import { Link } from "@/components/Link";
-import { nav, site } from "@/lib/site";
+import { nav, site, whatsappLink } from "@/lib/site";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -12,6 +12,7 @@ export function Footer() {
         </nav>
         <div className="footer-contact">
           {site.phones.map((p) => <a key={p.tel} href={`tel:${p.tel}`}>{p.label}</a>)}
+          <a href={whatsappLink("Hello Move to Impact")} target="_blank" rel="noreferrer">WhatsApp 0705 698 1398</a>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.instagram.url} target="_blank" rel="noreferrer">Instagram {site.instagram.handle}</a>
         </div>

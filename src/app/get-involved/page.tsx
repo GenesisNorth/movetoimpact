@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Contact } from "@/components/Contact";
 import { Give } from "@/components/Give";
-import { site } from "@/lib/site";
+import { site, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Get involved", description: "Give, volunteer, partner or put a school forward for Move to Impact's tenth edition." };
 
@@ -27,6 +27,7 @@ export default function GetInvolved() {
             <p>We need volunteers, speakers, sponsors and schools. Write to us here, email us, or call and speak to the team.</p>
             <ul className="lines">
               {site.phones.map((p) => <li key={p.tel}><a href={`tel:${p.tel}`}>{p.label}</a></li>)}
+              <li><a href={whatsappLink("Hello Move to Impact")} target="_blank" rel="noreferrer">WhatsApp 0705 698 1398</a></li>
               <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><a href={site.instagram.url} target="_blank" rel="noreferrer">{site.instagram.handle}</a></li>
             </ul>

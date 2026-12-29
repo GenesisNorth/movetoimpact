@@ -8,7 +8,7 @@ export const site = {
     { label: "0705 698 1398", tel: "+2347056981398" },
     { label: "0813 910 0549", tel: "+2348139100549" },
   ],
-  whatsapp: "2347056981398",
+  whatsapp: "2347056981398", // 0705 698 1398
   email: "oyebanjobosola@gmail.com",
 };
 
