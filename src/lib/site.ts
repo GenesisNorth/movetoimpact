@@ -90,6 +90,10 @@ export const editions: Edition[] = [
     ],
     facts: ["3 scholarships", "₦810,000 in prizes", "1 public address system"],
     image: { src: "/images/host-1400.webp", alt: "A Move to Impact host dances in a school courtyard while students watch", pos: "50% 60%" },
+    day: {
+      text: "The day was 30 April 2024 at Surulere Girls Secondary School, under the theme Your Dreams Are Valid. Students sat with the team in small groups, and learnt practical skills in hands-on workshops.",
+      photos: ["e7-a1", "e7-a0", "e7-a3"], album: "seventh", label: "See the 7th edition photos",
+    },
   },
   {
     n: 8, year: "2025", when: "May 2025", place: "Surulere, Lagos", title: "Ten schools, one final",

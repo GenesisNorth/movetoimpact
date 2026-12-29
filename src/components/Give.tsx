@@ -3,7 +3,7 @@ import { useState } from "react";
 import { costs, naira, whatsappLink } from "@/lib/site";
 
 const MIN = costs.kit;
-const presets = [10_000, 20_000, 50_000, 100_000, 500_000];
+const presets = [10_000, 20_000, 50_000, 100_000, 500_000, 1_000_000];
 const MAX = 100_000_000;
 
 export function Give() {
@@ -38,7 +38,7 @@ export function Give() {
         <p className="give-say" aria-live="polite">
           {kits === 0
             ? <>{naira(costs.kit)} supports one child.</>
-            : <><strong>{kits.toLocaleString("en-NG")} {kits === 1 ? "child" : "children"}</strong> supported with books, notebooks and writing pads, or <strong>{sch >= 1 ? `${sch.toLocaleString("en-NG")} full ${sch === 1 ? "scholarship" : "scholarships"}` : `${Math.max(pct, 1)}% of a scholarship`}</strong>.</>}
+            : <><strong>{kits.toLocaleString("en-NG")} {kits === 1 ? "child" : "children"}</strong> supported with sandals, or <strong>{sch >= 1 ? `${sch.toLocaleString("en-NG")} full ${sch === 1 ? "scholarship" : "scholarships"}` : `${Math.max(pct, 1)}% of a scholarship`}</strong>.</>}
         </p>
         <p className="small">Each dot is one child. Every {naira(costs.kit)} supports one child, so {naira(2 * costs.kit)} supports two, and so on. A full scholarship costs {naira(costs.scholarship)}.</p>
       </div>
