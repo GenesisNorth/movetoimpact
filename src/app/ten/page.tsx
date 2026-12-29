@@ -4,6 +4,7 @@ import { Ring } from "@/components/Ring";
 import { NigeriaMap } from "@/components/NigeriaMap";
 import { Shoes } from "@/components/Shoes";
 import { Budget } from "@/components/Budget";
+import { Money } from "@/components/Currency";
 import { anniversary, naira, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -87,7 +88,7 @@ export default function Ten() {
                   <h3>{p.title}</h3>
                   <ol>
                     {p.places.map((v, i) => (
-                      <li key={i}><span>{p.places.length > 1 ? places[i] : "Winner"}</span><strong>{naira(v)}</strong></li>
+                      <li key={i}><span>{p.places.length > 1 ? places[i] : "Winner"}</span><strong><Money n={v} /></strong></li>
                     ))}
                   </ol>
                 </article>
@@ -98,7 +99,7 @@ export default function Ten() {
             <p className="meta">The other seven schools</p>
             <article className="purse-card purse-solo">
               <h3>{prizes.other.title}</h3>
-              <ol><li><span>Winner, in each school</span><strong>{naira(prizes.other.places[0])}</strong></li></ol>
+              <ol><li><span>Winner, in each school</span><strong><Money n={prizes.other.places[0]} /></strong></li></ol>
             </article>
           </div>
         </div>

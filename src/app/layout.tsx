@@ -8,6 +8,7 @@ import "./ten.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Motion } from "@/components/Motion";
+import { CurrencyProvider } from "@/components/Currency";
 import { site } from "@/lib/site";
 
 const description = "Move to Impact supports students and young mothers in Nigeria with scholarships, academic competitions, learning materials and year-round follow-up. Celebrating our 10th anniversary.";
@@ -25,11 +26,13 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-NG">
       <body>
+        <CurrencyProvider>
         <a className="skip" href="#main">Skip to content</a>
         <Header />
         <main id="main">{children}</main>
         <Footer />
         <Motion />
+        </CurrencyProvider>
       </body>
     </html>
   );

@@ -3,7 +3,8 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { naira, prizes } from "@/lib/site";
+import { prizes } from "@/lib/site";
+import { Money } from "./Currency";
 
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 const top = Math.max(...prizes.map((p) => p.amount));
@@ -22,7 +23,7 @@ export function Prizes() {
       {prizes.map((p) => (
         <div key={p.year} className="prize" style={{ "--k": Math.sqrt(p.amount / top) } as React.CSSProperties}>
           <div className="prize-disc" />
-          <p><strong>{naira(p.amount)}</strong>{p.year}</p>
+          <p><strong><Money n={p.amount} /></strong>{p.year}</p>
         </div>
       ))}
     </div>

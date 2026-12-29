@@ -234,3 +234,14 @@ main:has(> .band-teal:last-child) + .footer { background: #fff; }
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
   .hero { height: auto; } .hero-stage { position: relative; } .hero-end { display: none; }
 }
+
+/* Amounts in the visitor's own currency */
+.fx { font: 500 max(.62em, .8rem)/1.3 var(--text); letter-spacing: 0; opacity: .72; white-space: nowrap; }
+.prize .fx, .budget-lines .fx, .purse-card .fx { display: block; font-size: .82rem; margin-top: 2px; }
+.purse-card li:first-child .fx { color: var(--ink); }
+.give-fx { font: 400 clamp(1.2rem, 2vw, 1.6rem)/1.2 var(--display); color: var(--muted); margin-top: -10px; }
+.budget-fx { margin-top: -16px; font: 400 clamp(1.2rem, 2vw, 1.6rem)/1.2 var(--display); opacity: .75; }
+.fx-pick { display: grid; gap: 8px; justify-items: start; margin-top: 6px; }
+.fx-pick label { font-weight: 600; font-size: .95rem; }
+.fx-pick select { min-height: 46px; padding: 8px 40px 8px 16px; border: 2px solid var(--ink); border-radius: 99px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23041e21' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center; appearance: none; font: 500 1rem var(--text); cursor: pointer; }
+.fx-pick .small a { color: inherit; }
