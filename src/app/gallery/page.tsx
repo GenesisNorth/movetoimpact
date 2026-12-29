@@ -5,7 +5,7 @@ import { full, pick, small } from "@/lib/gallery";
 
 export const metadata: Metadata = { title: "Gallery", description: "Photos from Move to Impact editions and outreach in Lagos, Ibadan and Abeokuta." };
 
-const lead = pick("e8-137", "e9-146", "abk-024");
+const lead = pick("e8-a2", "e9-146", "abk-024");
 
 export default function GalleryPage() {
   return (

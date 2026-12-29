@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Programmes } from "@/components/Programmes";
 import { Prizes } from "@/components/Prizes";
 import { Tenth } from "@/components/Tenth";
+import { Sdgs } from "@/components/Sdgs";
 
 export const metadata: Metadata = { title: "What we do", description: "Scholarships, competitions, teaching, donations and school projects, with follow-up throughout the year." };
 
@@ -20,6 +21,7 @@ export default function Work() {
         <div className="wrap"><h1 data-rise>One school at a time, and the whole school at once.</h1></div>
       </section>
       <section className="wrap section"><h2 data-rise className="measure">Five ways we help</h2><Programmes /></section>
+      <Sdgs />
       <section className="band-deep">
         <div className="wrap section">
           <h2 data-rise className="measure">How an edition works</h2>

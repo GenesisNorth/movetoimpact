@@ -101,8 +101,8 @@ export const editions: Edition[] = [
     facts: ["10 schools", "₦1,350,000 in prizes"],
     image: { src: "/images/gift-1400.webp", alt: "The spelling bee winner holds her plaque and gift with her teachers, behind a ₦250,000 Move to Impact prize cheque", pos: "45% 60%" },
     day: {
-      text: "The final was on 7 May 2025, under the theme Be The Change. Finalists sat on stage with their school numbers, guest speakers held a panel, and student dance crews competed for Beat and Feet medals.",
-      photos: ["e8-029", "e8-137", "e8-123"], album: "eighth", label: "See the 8th edition photos",
+      text: "The final was on 7 May 2025, under the theme Be The Change. Finalists sat on stage with their school numbers, guest speakers held a panel, and the winners went home with prize cheques and plaques.",
+      photos: ["e8-029", "e8-a2", "e8-a6"], album: "eighth", label: "See the 8th edition photos",
     },
   },
   {
@@ -212,3 +212,12 @@ export const anniversary = {
   ],
   phases: ["Planning", "Fundraising", "Choosing the schools", "Building partnerships", "Ten school visits", "Documenting it all"],
 };
+
+/** The UN Sustainable Development Goals our work contributes to, in order of how central they are. Colours are the official SDG colours. */
+export const sdgs = [
+  { n: 4, title: "Quality Education", colour: "#C5192D", text: "Everything we do starts here. Scholarships, learning materials, academic competitions, career talks and practical skills, so students stay in school and aim higher." },
+  { n: 1, title: "No Poverty", colour: "#E5243B", text: "We pay school bills and support young mothers and families, so a lack of money does not end a child’s education." },
+  { n: 5, title: "Gender Equality", colour: "#FF3A21", text: "We work in girls’ schools and with young mothers whose education stopped too early." },
+  { n: 10, title: "Reduced Inequalities", colour: "#DD1367", text: "We go to the communities society too often overlooks, and we keep going back." },
+  { n: 17, title: "Partnerships for the Goals", colour: "#19486A", text: "Schools, sponsors, foundations and volunteers work together on every edition." },
+];

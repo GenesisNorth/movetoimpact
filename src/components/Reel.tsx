@@ -9,8 +9,8 @@ import { Link } from "./Link";
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const rows = [
-  pick("e8-137", "e9-146", "abk-024", "e8-027", "e9-095", "e8-123", "abk-010"),
-  pick("e9-089", "e8-088", "abk-086", "e9-073", "e8-126", "e9-038", "e8-153"),
+  pick("e8-a2", "e9-146", "abk-024", "e8-027", "e9-095", "e8-a6", "abk-010"),
+  pick("e9-089", "e8-088", "abk-086", "e9-073", "e8-a4", "e9-038", "e8-153"),
 ];
 
 /** Two rows of photos that slide past each other as the page scrolls. */
