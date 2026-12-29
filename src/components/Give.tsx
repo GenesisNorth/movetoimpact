@@ -2,7 +2,8 @@
 import { useState } from "react";
 import { costs, naira, whatsappLink } from "@/lib/site";
 
-const presets = [3500, 35000, 100000, 250000, 700000];
+const MIN = 10_000;
+const presets = [MIN, 35000, 100000, 250000, 700000];
 const MAX = 100_000_000;
 
 export function Give() {
@@ -25,9 +26,9 @@ export function Give() {
         <div className="chips" role="group" aria-label="Suggested amounts">
           {presets.map((p) => <button key={p} type="button" aria-pressed={p === amount} onClick={() => setAmount(p)}>{naira(p)}</button>)}
         </div>
-        {amount > 0
+        {amount >= MIN
           ? <a className="btn btn-o" href={whatsappLink(msg)} target="_blank" rel="noreferrer">Give {naira(amount)} on WhatsApp</a>
-          : <p className="small">Enter an amount to continue.</p>}
+          : <p className="small">{amount > 0 ? `The minimum gift is ${naira(MIN)}.` : `Enter an amount of ${naira(MIN)} or more to continue.`}</p>}
         <p className="small">This opens a message to our team, who will reply with how to pay. No payment is taken on this website.</p>
       </div>
       <div className="give-out">
