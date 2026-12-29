@@ -4,6 +4,7 @@ export const site = {
   url: "https://example.com", // TODO: replace with the real domain before launch
   tagline: "Building tomorrow, today.",
   instagram: { handle: "@movetoimpactt", url: "https://www.instagram.com/movetoimpactt/" },
+  youtube: { handle: "@MoveToImpact", url: "https://www.youtube.com/@MoveToImpact" },
   phones: [
     { label: "0705 698 1398", tel: "+2347056981398" },
     { label: "0813 910 0549", tel: "+2348139100549" },
@@ -225,3 +226,13 @@ export const sdgs = [
   { n: 10, title: "Reduced Inequalities", colour: "#DD1367", text: "We go to the communities society too often overlooks, and we keep going back." },
   { n: 17, title: "Partnerships for the Goals", colour: "#19486A", text: "Schools, sponsors, foundations and volunteers work together on every edition." },
 ];
+
+/** The video testimonial on the home and story pages. */
+export const testimonial = {
+  id: "Vmp5oVFezew",
+  title: "Move to Impact testimonial, 17 January 2024",
+  when: "January 2024",
+  quote: "God bless you, for this token.",
+  poster: "/images/testimonial-2024.webp",
+  posterSmall: "/images/testimonial-2024-800.webp",
+};

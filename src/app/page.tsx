@@ -8,6 +8,7 @@ import { Tenth } from "@/components/Tenth";
 import { Impact } from "@/components/Impact";
 import { Founder } from "@/components/Founder";
 import { Sdgs } from "@/components/Sdgs";
+import { Testimonial } from "@/components/Testimonial";
 import { christmas } from "@/lib/site";
 
 export default function Home() {
@@ -49,6 +50,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <Testimonial />
       <Reel />
       <Founder />
       <Tenth />

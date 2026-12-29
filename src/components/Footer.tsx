@@ -15,6 +15,7 @@ export function Footer() {
           <a href={whatsappLink("Hello Move to Impact")} target="_blank" rel="noreferrer">WhatsApp 0705 698 1398</a>
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.instagram.url} target="_blank" rel="noreferrer">Instagram {site.instagram.handle}</a>
+          <a href={site.youtube.url} target="_blank" rel="noreferrer">YouTube {site.youtube.handle}</a>
         </div>
       </div>
       <div className="wrap"><Logo mono className="footer-logo" /></div>

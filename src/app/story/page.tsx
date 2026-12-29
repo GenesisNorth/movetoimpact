@@ -3,6 +3,7 @@ import { Tenth } from "@/components/Tenth";
 import { Ring } from "@/components/Ring";
 import { Strip } from "@/components/Strip";
 import { Founder } from "@/components/Founder";
+import { Testimonial } from "@/components/Testimonial";
 import { pick } from "@/lib/gallery";
 import { christmas, editions } from "@/lib/site";
 
@@ -57,6 +58,7 @@ export default function Story() {
           </div>
         </div>
       </section>
+      <Testimonial />
       <Tenth />
     </>
   );
