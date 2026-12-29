@@ -117,10 +117,10 @@ button, input, textarea { font: inherit; color: inherit; }
 /* Prizes */
 .split { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(48px, 7vw, 120px); align-items: end; }
 .split > div:first-child { display: grid; gap: 24px; align-self: start; } .split > div > p { max-width: 42ch; font-size: 1.15rem; }
-.prizes { --m: min(19vw, 310px); display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.prizes { --m: min(12vw, 200px); display: flex; align-items: flex-end; justify-content: space-between; gap: clamp(16px, 2vw, 32px); }
 .prize-disc { width: calc(var(--m) * var(--k)); aspect-ratio: 1; border-radius: 50%; background: var(--orange); transform-origin: 50% 100%; margin-inline: auto; }
-.prize:nth-child(2) .prize-disc { background: #fff; } .prize:nth-child(3) .prize-disc { background: var(--deep); }
-.prize p { text-align: center; margin-top: 20px; } .prize strong { display: block; font: 400 clamp(1.25rem, 2.2vw, 2rem)/1.2 var(--display); }
+.prize:nth-child(2) .prize-disc { background: #fff; } .prize:nth-child(3) .prize-disc { background: var(--deep); } .prize:nth-child(4) .prize-disc { background: var(--ember); }
+.prize p { text-align: center; margin-top: 20px; } .prize strong { display: block; font: 400 clamp(1.1rem, 1.6vw, 1.6rem)/1.2 var(--display); white-space: nowrap; }
 
 /* Christmas */
 .xmas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 72px); margin-top: clamp(40px, 6vw, 88px); }
@@ -220,7 +220,7 @@ main:has(> .band-teal:last-child) + .footer { background: #fff; }
   .circle-year { place-content: end center; padding-bottom: 24%; font-size: clamp(3.2rem, 10svh, 5.5rem); } .circle-year span { font-size: .95rem; }
   .circle-text { padding: 48px var(--gut) 12svh; } .circle-text li { min-height: 52svh; }
   .prog-stage { display: none; } .prog article img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 16px; margin-top: 8px; } .prog article[data-on=true] h3 { transform: none; }
-  .prizes { --m: 37vw; }
+  .prizes { --m: 24vw; gap: 10px; } .prize strong { font-size: .88rem; } .prize p { font-size: .9rem; }
   .xmas, .steps { grid-template-columns: minmax(0, 1fr); } .xmas { gap: 56px; }
   .impact { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 20px; } .impact-n { font-size: clamp(3.4rem, 16vw, 5rem); }
   .founder { grid-template-columns: minmax(0, 1fr); } .founder-pic { width: min(100%, 420px); } .founder-full .founder-pic { position: relative; top: 0; }

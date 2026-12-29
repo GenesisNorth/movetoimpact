@@ -31,7 +31,7 @@ export default function Home() {
       <section className="band-teal">
         <div className="wrap section split">
           <div>
-            <h2 data-rise>In two years, our prize money grew five times over.</h2>
+            <h2 data-rise>Since 2023, we have given ₦3,750,000 in prizes.</h2>
             <p>Every winner of our academic competitions takes home cash. Here is the total we gave out in prizes each year, shared among the winners.</p>
           </div>
           <Prizes />

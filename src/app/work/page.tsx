@@ -30,7 +30,7 @@ export default function Work() {
         <div className="wrap section split">
           <div>
             <h2 data-rise>A prize worth studying for</h2>
-            <p>Spelling bee, debate, mathematics and essay winners take home cash. Our total prize money has grown every year.</p>
+            <p>Spelling bee, debate, mathematics and essay winners take home cash. Here is the total prize money we have given out each year.</p>
           </div>
           <Prizes />
         </div>

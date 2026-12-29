@@ -78,7 +78,7 @@ export const editions: Edition[] = [
       "We chose one high school in Obanikoro and worked with all of it, on the theme Developing Your Talent.",
       "Together with the school we funded scholarships, donated educational materials and extra facilities, and hosted a spelling bee, a debate and a spoken word event. Every participant went home with a certificate.",
     ],
-    facts: ["5 scholarships", "₦50,000 prizes"],
+    facts: ["5 scholarships", "₦540,000 in prizes"],
     image: { src: "/images/speaker.webp", alt: "A student speaks into a microphone on the sixth edition stage", pos: "40% 50%" },
   },
   {
@@ -88,7 +88,7 @@ export const editions: Edition[] = [
       "The seventh edition went beyond academics. Professionals taught students soap making, juice making and tie-dye, and a creative segment invited anyone with a talent to show it on the spot.",
       "There was a spelling bee, a debate and a mathematics competition. We funded three scholarships and left the school with a public address system of its own.",
     ],
-    facts: ["3 scholarships", "₦100,000 prizes", "1 public address system"],
+    facts: ["3 scholarships", "₦810,000 in prizes", "1 public address system"],
     image: { src: "/images/host-1400.webp", alt: "A Move to Impact host dances in a school courtyard while students watch", pos: "50% 60%" },
   },
   {
@@ -98,7 +98,7 @@ export const editions: Edition[] = [
       "Our breakout year. We expanded to ten secondary schools and held the final at Surulere Girls Secondary School.",
       "Speakers from the creative industries led the sessions. Winners of the spelling bee, debate and mathematics competitions took home cash prizes and plaques, and we partnered with Beat and Feet on a dance contest.",
     ],
-    facts: ["10 schools", "₦250,000 prizes"],
+    facts: ["10 schools", "₦1,350,000 in prizes"],
     image: { src: "/images/winners-1400.webp", alt: "The winning crew of the inter-school dance contest hold up their ₦100,000 prize cheque on stage", pos: "50% 50%" },
     day: {
       text: "The final was on 7 May 2025, under the theme Be The Change. Finalists sat on stage with their school numbers, guest speakers held a panel, and student dance crews competed for Beat and Feet medals.",
@@ -112,7 +112,7 @@ export const editions: Edition[] = [
       "The ninth edition was planned around Jericho High School in Ibadan, with panel sessions led by the Onakwe Educational Foundation.",
       "The goals: scholarships for six students, learning materials for 200, three academic competitions, five renovated classroom whiteboards, and contact with the school for a full year afterwards.",
     ],
-    facts: ["6 scholarships", "200 students", "5 classroom boards"],
+    facts: ["6 scholarships", "200 students", "5 classroom boards", "₦1,050,000 in prizes"],
     image: { src: "/images/students-1400.webp", alt: "Students in yellow and pink uniforms laugh together under a canopy", pos: "60% 60%" },
     day: {
       text: "On 15 May 2026 we set up tents and a stage on the field at Jericho. Students competed in mathematics, spelling and debate, broke into small groups for sessions under the canopies, and went home with gift bags. Winners left with plaques and cash prizes.",
@@ -161,10 +161,12 @@ export const programmes = [
   { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school.webp", alt: "Students and volunteers stand together outside a school" } },
 ];
 
+/** Total prize money given out each year, shared among the winners. */
 export const prizes = [
-  { year: "2023", amount: 50000 },
-  { year: "2024", amount: 100000 },
-  { year: "2025", amount: 250000 },
+  { year: "2023", amount: 540000 },
+  { year: "2024", amount: 810000 },
+  { year: "2025", amount: 1350000 },
+  { year: "2026", amount: 1050000 },
 ];
 
 /** What a gift supports. `kit` is the gift that covers one child; the scholarship figure comes from the ninth edition budget. */
