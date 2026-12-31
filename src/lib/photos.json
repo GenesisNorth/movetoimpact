@@ -1,4 +1,16 @@
 {
+  "b2s": [
+    {"id": "b2s-01", "w": 810, "h": 1080, "alt": "A volunteer talks with students in blue berets", "solo": true},
+    {"id": "b2s-02", "w": 810, "h": 1080, "alt": "A volunteer kneels to fit a student with new school shoes"},
+    {"id": "b2s-03", "w": 810, "h": 1080, "alt": "A student's new shoes are fastened, one foot at a time"},
+    {"id": "b2s-04", "w": 1080, "h": 771, "alt": "Volunteers crouch to help students try on their new shoes"},
+    {"id": "b2s-05", "w": 810, "h": 1080, "alt": "A volunteer carries a pair of new shoes along the school corridor"},
+    {"id": "b2s-06", "w": 1080, "h": 771, "alt": "Two volunteers unpack bags of new school shoes"},
+    {"id": "b2s-07", "w": 810, "h": 1080, "alt": "A volunteer listens closely to a group of students", "solo": true},
+    {"id": "b2s-08", "w": 1080, "h": 810, "alt": "A volunteer hands a student a pair of new socks"},
+    {"id": "b2s-09", "w": 1080, "h": 771, "alt": "Students line up in the school yard as the team gets ready"},
+    {"id": "b2s-10", "w": 716, "h": 1280, "alt": "Rows of new black school shoes on students' feet", "solo": true}
+  ],
   "abk": [
     {"id": "abk-086", "w": 1600, "h": 1067, "alt": "Students on the school steps holding their new sandals, with the team behind them"},
     {"id": "abk-010", "w": 1600, "h": 1067, "alt": "Students in white dresses and green berets applaud"},
@@ -16,6 +28,14 @@
     {"id": "abk-084", "w": 1600, "h": 1067, "alt": "Students, staff and the team on the school steps"}
   ],
   "e9": [
+    {"id": "e9-c01", "w": 1600, "h": 1200, "alt": "Volunteers go over notes together on the field at Jericho High School"},
+    {"id": "e9-c02", "w": 1600, "h": 1200, "alt": "The team gathers and chats on the field before the programme"},
+    {"id": "e9-c03", "w": 1600, "h": 1067, "alt": "Guests and volunteers catch up on the Jericho field"},
+    {"id": "e9-c04", "w": 1600, "h": 1200, "alt": "Two members of the team smile for the camera beside the tents"},
+    {"id": "e9-c05", "w": 1600, "h": 1200, "alt": "Three friends of the movement pose in front of Jericho High School"},
+    {"id": "e9-c06", "w": 1600, "h": 1070, "alt": "Volunteers and guests line up for a group photo on the field"},
+    {"id": "e9-c07", "w": 1107, "h": 1600, "alt": "Two guests give peace signs in front of the school"},
+    {"id": "e9-c08", "w": 1600, "h": 1200, "alt": "The volunteer team in MTI vests celebrates under the canopy"},
     {"id": "e9-018", "w": 1600, "h": 1200, "alt": "Jericho High School, with tents and a stage set up on the field"},
     {"id": "e9-146", "w": 1600, "h": 1200, "alt": "Younger students clap along from the front rows"},
     {"id": "e9-038", "w": 1600, "h": 1200, "alt": "A student speaks into a microphone as her schoolmates line up", "x": "12%"},
@@ -48,6 +68,14 @@
     {"id": "e9-202", "w": 1600, "h": 1200, "alt": "The volunteer team poses with arms wide open"}
   ],
   "e8": [
+    {"id": "e8-c01", "w": 810, "h": 1080, "alt": "A guest in an MTI-branded jacket watches the programme from the front row"},
+    {"id": "e8-c02", "w": 756, "h": 1080, "alt": "A volunteer in a Move to Impact T-shirt and beaded cap", "solo": true},
+    {"id": "e8-c03", "w": 1042, "h": 1080, "alt": "A Be The Change gift box with a tote bag, sequinned notebook and bottle"},
+    {"id": "e8-c04", "w": 1080, "h": 720, "alt": "Guests under the canopy cheer and laugh during the programme"},
+    {"id": "e8-c05", "w": 720, "h": 1080, "alt": "A volunteer checks a list with team members in Move to Impact T-shirts"},
+    {"id": "e8-c06", "w": 1080, "h": 728, "alt": "Volunteers coordinate on the school field as a student walks past"},
+    {"id": "e8-c07", "w": 790, "h": 1080, "alt": "Two volunteers share a laugh at the guests' table"},
+    {"id": "e8-c08", "w": 758, "h": 1080, "alt": "The host speaks into the microphone in front of the Move to Impact backdrop", "solo": true},
     {"id": "e8-027", "w": 1600, "h": 1067, "alt": "Students explore a photo wall that reads Welcome to Move to Impact"},
     {"id": "e8-029", "w": 1600, "h": 1086, "alt": "The stage in the school yard, with the Be The Change banner across it"},
     {"id": "e8-a2", "w": 1080, "h": 748, "alt": "A winner in a blue beret holds her plaque and a ₦250,000 Move to Impact cheque beside a guest", "solo": true, "x": "70%"},
