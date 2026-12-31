@@ -40,8 +40,9 @@ export default function Story() {
         <div className="wrap section">
           <div className="split">
             <div>
-              <h2 data-rise>In October 2026, we brought new sandals to Abeokuta.</h2>
-              <p>On 9 October we visited Baptist Girls College, Idi-Aba. Students wrote, took the microphone and spoke to a full hall. Then we gave out new sandals, and the team helped them find the right fit.</p>
+              <p className="meta">October 2026, Abeokuta</p>
+              <h2 data-rise>Back to School Edition</h2>
+              <p>On 9 October, we visited Baptist Girls College, Idi-Aba, Abeokuta, where students participated in interactive sessions, shared their thoughts and showcased their confidence. We also distributed brand-new sandals, ensuring students had the right fit as they prepared for a new school term.</p>
             </div>
             <div className="disc" data-open><img src="/images/gallery/abk-086-1600.webp" alt="Students on the school steps holding their new sandals, with the team behind them" loading="lazy" /></div>
           </div>
