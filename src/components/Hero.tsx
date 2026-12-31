@@ -80,8 +80,7 @@ export function Hero() {
         <div className="hero-zero"><Ring /></div>
         <div className="hero-shade" />
         <div className="hero-copy">
-          <h1>Building tomorrow, today.</h1>
-          <p>For our 10th anniversary we are celebrating the students, schools and mothers we keep going back to.</p>
+          <h1>A decade of impact, a future of possibilities.</h1>
           <div className="row">
             <Link className="btn btn-o" href="/get-involved/">Join the tenth</Link>
             <Link className="btn btn-line" href="/story/">See our story</Link>
