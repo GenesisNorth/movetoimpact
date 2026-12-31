@@ -166,7 +166,7 @@ export const programmes = [
   { title: "Competitions", text: "Spelling bee, debate, mathematics and essay writing, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
   { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/teaching-1400.webp", alt: "A volunteer in a Move to Impact shirt talks with students in green uniforms" } },
   { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and clothing where it is needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
-  { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school-project-1400.webp", alt: "The team on stage presents a donation to the school" } },
+  { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school-project-1400.webp", alt: "The team on stage presents a donation to the school", pos: "85% 50%" } },
 ];
 
 /** Total prize money given out each year, shared among the winners. */

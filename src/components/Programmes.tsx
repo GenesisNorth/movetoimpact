@@ -15,14 +15,14 @@ export function Programmes() {
   return (
     <div className="prog">
       <div className="prog-stage" aria-hidden="true">
-        {programmes.map((p, i) => <img key={p.title} src={p.image.src} alt="" data-on={i === at} loading="lazy" />)}
+        {programmes.map((p, i) => <img key={p.title} src={p.image.src} alt="" data-on={i === at} loading="lazy" style={p.image.pos ? { objectPosition: p.image.pos } : undefined} />)}
       </div>
       <div ref={list}>
         {programmes.map((p, i) => (
           <article key={p.title} data-i={i} data-on={i === at} onPointerEnter={(e) => e.pointerType === "mouse" && setAt(i)}>
             <h3>{p.title}</h3>
             <p>{p.text}</p>
-            <img src={p.image.src} alt={p.image.alt} loading="lazy" />
+            <img src={p.image.src} alt={p.image.alt} loading="lazy" style={p.image.pos ? { objectPosition: p.image.pos } : undefined} />
           </article>
         ))}
       </div>
