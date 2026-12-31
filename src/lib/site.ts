@@ -1,7 +1,7 @@
 /** Everything an editor is likely to change lives in this file. */
 export const site = {
   name: "Move to Impact",
-  url: "https://example.com", // TODO: replace with the real domain before launch
+  url: "https://www.movetoimpact.org",
   tagline: "Building tomorrow, today.",
   instagram: { handle: "@movetoimpactt", url: "https://www.instagram.com/movetoimpactt/" },
   youtube: { handle: "@MoveToImpact", url: "https://www.youtube.com/@MoveToImpact" },
@@ -10,7 +10,7 @@ export const site = {
     { label: "0813 910 0549", tel: "+2348139100549" },
   ],
   whatsapp: "2347056981398", // 0705 698 1398
-  email: "oyebanjobosola@gmail.com",
+  email: "MovetoImpactt@gmail.com",
 };
 
 export const whatsappLink = (text: string) =>
@@ -52,17 +52,19 @@ export const editions: Edition[] = [
     n: 2, year: "2019", when: "April 2019", place: "Ajegunle, Lagos", title: "We went back",
     short: "Same community, on purpose. A bigger team, and more to share.",
     body: ["A year later we returned to the same community, and we did it on purpose. This time we came with a bigger team and more materials to share."],
+    image: { src: "/images/story/2019-1400.webp", alt: "A volunteer talks with children gathered in the Ajegunle community", pos: "45% 45%" },
   },
   {
     n: 3, year: "2020", when: "2020", place: "Ajegunle, Lagos", title: "Through the pandemic",
     short: "While much of the world stopped, a small team took precautions and returned.",
     body: ["COVID-19 halted many initiatives. We took precautions and returned to the same community to offer hope in a hard year, small as we were."],
+    image: { src: "/images/story/2020-1400.webp", alt: "Children in face masks stand with the team beneath a mural that reads The main hope of a nation lies in the proper education", pos: "50% 45%" },
   },
   {
     n: 4, year: "2021", when: "2021", place: "Ajegunle, Lagos", title: "The first career talk",
     short: "Pens, notebooks and flasks, and a conversation about what comes after school.",
     body: ["We returned with pens, notebooks and flasks. We also held a career talk, so students could picture what comes after school."],
-    image: { src: "/images/panelist.webp", alt: "A panellist listens to a question, microphone in hand" },
+    image: { src: "/images/story/2021-1400.webp", alt: "Volunteers and young people gather together in an Ajegunle street", pos: "50% 50%" },
   },
   {
     n: 5, year: "2022", when: "2022", place: "Lagos", title: "Young mothers, too",
@@ -71,6 +73,7 @@ export const editions: Edition[] = [
       "For our fifth edition we celebrated in grand style, and widened the circle.",
       "Alongside the school children we focused on young mothers: women who would have gone further in their education but lacked the motivation or the funding, and who needed help to provide for themselves and their children.",
     ],
+    image: { src: "/images/story/2022-1400.webp", alt: "The team in Move to Impact shirts with young people and mothers in a narrow street", pos: "40% 50%" },
   },
   {
     n: 6, year: "2023", when: "16 March 2023", place: "Obanikoro, Lagos", title: "Developing Your Talent",
@@ -90,7 +93,7 @@ export const editions: Edition[] = [
       "There was a spelling bee, a debate and a mathematics competition. We funded three scholarships and left the school with a public address system of its own.",
     ],
     facts: ["3 scholarships", "₦810,000 in prizes", "1 public address system"],
-    image: { src: "/images/host-1400.webp", alt: "A Move to Impact host dances in a school courtyard while students watch", pos: "50% 60%" },
+    image: { src: "/images/story/2024-1400.webp", alt: "Students in green uniforms hold up their certificates on stage", pos: "50% 55%" },
     day: {
       text: "The day was 30 April 2024 at Surulere Girls Secondary School, under the theme Your Dreams Are Valid. Students sat with the team in small groups, and learnt practical skills in hands-on workshops.",
       photos: ["e7-a1", "e7-a0", "e7-a3"], album: "seventh", label: "See the 7th edition photos",
@@ -118,7 +121,7 @@ export const editions: Edition[] = [
       "The goals: scholarships for six students, learning materials for 200, three academic competitions, five renovated classroom whiteboards, and contact with the school for a full year afterwards.",
     ],
     facts: ["6 scholarships", "200 students", "5 classroom boards", "₦1,050,000 in prizes"],
-    image: { src: "/images/students-1400.webp", alt: "Students in yellow and pink uniforms laugh together under a canopy", pos: "60% 60%" },
+    image: { src: "/images/story/2026-1400.webp", alt: "A volunteer hands out gift bags to students under a canopy", pos: "62% 50%" },
     day: {
       text: "On 15 May 2026 we set up tents and a stage on the field at Jericho. Students competed in mathematics, spelling and debate, broke into small groups for sessions under the canopies, and went home with gift bags. Winners left with plaques and cash prizes.",
       photos: ["e9-095", "e9-103", "e9-167"], album: "ninth", label: "See the 9th edition photos",
@@ -161,9 +164,9 @@ export const founder = {
 export const programmes = [
   { title: "Scholarships", text: "We pay academic bills for students who would struggle to stay in school without help. More than 30 since 2023, and we are still counting.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
   { title: "Competitions", text: "Spelling bee, debate, mathematics and essay writing, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
-  { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/panelist.webp", alt: "A panellist listens to a question, microphone in hand" } },
+  { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/teaching-1400.webp", alt: "A volunteer in a Move to Impact shirt talks with students in green uniforms" } },
   { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and clothing where it is needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
-  { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school.webp", alt: "Students and volunteers stand together outside a school" } },
+  { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school-project-1400.webp", alt: "The team on stage presents a donation to the school" } },
 ];
 
 /** Total prize money given out each year, shared among the winners. */
@@ -230,8 +233,8 @@ export const sdgs = [
 /** The video testimonial on the home and story pages. */
 export const testimonial = {
   id: "Vmp5oVFezew",
-  title: "Move to Impact testimonial, 17 January 2024",
-  when: "January 2024",
+  title: "Move to Impact testimonial, December 2023",
+  when: "December 2023",
   quote: "God bless you, for this token.",
   poster: "/images/testimonial-2024.webp",
   posterSmall: "/images/testimonial-2024-800.webp",
