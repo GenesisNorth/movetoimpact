@@ -83,12 +83,12 @@ export const editions: Edition[] = [
   },
   {
     n: 6, year: "2023", when: "16 March 2023", place: "Obanikoro, Lagos", title: "Developing Your Talent",
-    short: "A whole school for a whole day. Five scholarships, and our first spelling bee, debate and spoken word stage.",
+    short: "A whole school for a whole day. Seven scholarships, and our first spelling bee, debate and spoken word stage.",
     body: [
       "We partnered with a high school in Obanikoro to nurture students’ potential through scholarships, educational materials, facility support, and spelling bee, debate and spoken word competitions.",
       "The initiative also featured ₦540,000 in educational scholarship prizes, creating opportunities for students to learn, grow and showcase their talents.",
     ],
-    facts: ["5 scholarships", "₦540,000 in prizes"],
+    facts: ["7 educational scholarships", "₦540,000 in prizes"],
     image: { src: "/images/speaker.webp", alt: "A student speaks into a microphone on the sixth edition stage", pos: "40% 50%" },
   },
   {
@@ -96,9 +96,9 @@ export const editions: Edition[] = [
     short: "Academics in one room, soap making, juice making and tie-dye in the next.",
     body: [
       "Our seventh edition, themed Your Dreams Are Valid, took place at Surulere Girls Secondary School on 30 April 2024. Beyond academics, students participated in hands-on workshops in soap making, juice making and tie-dye, alongside spelling bee, debate and mathematics competitions.",
-      "We awarded 3 educational scholarships worth ₦810,000 in prizes and donated a public address system to the school, leaving behind both opportunities and lasting value.",
+      "We awarded 7 educational scholarships worth ₦810,000 in prizes and donated a public address system to the school, leaving behind both opportunities and lasting value.",
     ],
-    facts: ["3 scholarships", "₦810,000 in prizes", "1 public address system"],
+    facts: ["7 educational scholarships", "₦810,000 in prizes", "1 public address system"],
     image: { src: "/images/story/2024-1400.webp", alt: "Students in green uniforms hold up their certificates on stage", pos: "50% 55%" },
     day: {
       text: "Between the workshops and the competitions, students sat with the team in small groups.",
@@ -112,7 +112,7 @@ export const editions: Edition[] = [
       "Our breakout year saw us expand to ten secondary schools, culminating in a grand finale at Surulere Girls Secondary School on 7 May 2025, themed Be The Change.",
       "With sessions led by creative industry professionals, spelling bee, debate and mathematics competitions, and a dance contest in partnership with Beat and Feet, the edition awarded ₦1,350,000 in prizes, alongside plaques and recognition for outstanding students.",
     ],
-    facts: ["10 schools", "₦1,350,000 in prizes"],
+    facts: ["₦1,350,000 in prizes"],
     image: { src: "/images/gift-1400.webp", alt: "The spelling bee winner holds her plaque and gift with her teachers, behind a ₦250,000 Move to Impact prize cheque", pos: "45% 60%" },
     day: {
       text: "On the day, finalists sat on stage with their school numbers, guest speakers held a panel, and the winners went home with prize cheques.",
@@ -121,12 +121,12 @@ export const editions: Edition[] = [
   },
   {
     n: 9, year: "2026", when: "May 2026", place: "Ibadan", title: "Building Tomorrow, Today",
-    short: "Jericho High School, Ibadan: six scholarships, materials for 200 students and a year of staying in touch.",
+    short: "Jericho High School, Ibadan: seven scholarships, materials for 200 students and a year of staying in touch.",
     body: [
       "Our ninth edition took place at Jericho High School, Ibadan, on 15 May 2026, bringing together students for mathematics, spelling and debate competitions, alongside interactive learning sessions led by the Onakwe Educational Foundation.",
-      "The initiative supported 200 students with learning materials, awarded 6 scholarships worth ₦1,050,000 in prizes, and renovated 5 classroom boards, reinforcing our commitment to creating lasting educational impact.",
+      "The initiative supported 200 students with learning materials, awarded 7 educational scholarships worth ₦1,050,000 in prizes, and renovated 5 classroom boards, reinforcing our commitment to creating lasting educational impact.",
     ],
-    facts: ["6 scholarships", "200 students", "5 classroom boards", "₦1,050,000 in prizes"],
+    facts: ["7 educational scholarships", "200 students", "5 classroom boards", "₦1,050,000 in prizes"],
     image: { src: "/images/story/2026-1400.webp", alt: "A volunteer hands out gift bags to students under a canopy", pos: "62% 50%" },
     day: {
       text: "We set up tents and a stage on the field at Jericho. Students broke into small groups for sessions under the canopies, and went home with gift bags.",
@@ -168,11 +168,11 @@ export const founder = {
 };
 
 export const programmes = [
-  { title: "Scholarships", text: "We pay academic bills for students who would struggle to stay in school without help. More than 30 since 2023, and we are still counting.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
-  { title: "Competitions", text: "Spelling bee, debate, mathematics and essay writing, with real prize money and a real stage. Everyone who takes part is recognised.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
-  { title: "Teaching and learning", text: "Panels, career talks and hands-on workshops. Students hear from working professionals and learn skills they can earn from, such as soap making and tie-dye.", image: { src: "/images/teaching-1400.webp", alt: "A volunteer in a Move to Impact shirt talks with students in green uniforms" } },
-  { title: "Donations", text: "Books, notebooks, writing pads, bookmarks, and clothing where it is needed. Useful things, put directly into students’ hands.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
-  { title: "School projects", text: "Every school should keep something after we leave. It has been a public address system, extra facilities, and renovated classroom boards in the Ibadan plan.", image: { src: "/images/school-project-1400.webp", alt: "The team on stage presents a donation to the school", pos: "85% 50%" } },
+  { title: "Scholarships", text: "Supporting students with academic bills to keep them in school. Over 30 students supported since 2023 and counting.", image: { src: "/images/judge.webp", alt: "A student writes at a table while volunteers look on" } },
+  { title: "Competitions", text: "Spelling, debate, maths and essay competitions that celebrate talent, reward excellence and give every participant a voice.", image: { src: "/images/spelling.webp", alt: "A student bends over his answer sheet while classmates wait behind him" } },
+  { title: "Teaching and learning", text: "Career talks, expert sessions and practical workshops that equip students with knowledge and valuable, income-generating skills.", image: { src: "/images/teaching-1400.webp", alt: "A volunteer in a Move to Impact shirt talks with students in green uniforms" } },
+  { title: "Donations", text: "Books, notebooks, writing pads, bookmarks and clothing, provided directly to students who need them.", image: { src: "/images/bags-800.webp", alt: "Yellow Move to Impact gift bags lined up and ready to hand out" } },
+  { title: "School projects", text: "Providing lasting school improvements, including public address systems, classroom boards and essential facilities.", image: { src: "/images/school-project-1400.webp", alt: "The team on stage presents a donation to the school", pos: "85% 50%" } },
 ];
 
 /** Total prize money given out each year, shared among the winners. */
