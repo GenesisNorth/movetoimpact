@@ -68,7 +68,6 @@
     {"id": "e9-202", "w": 1600, "h": 1200, "alt": "The volunteer team poses with arms wide open"}
   ],
   "e8": [
-    {"id": "e8-c01", "w": 810, "h": 1080, "alt": "A guest in an MTI-branded jacket watches the programme from the front row"},
     {"id": "e8-c02", "w": 756, "h": 1080, "alt": "A volunteer in a Move to Impact T-shirt and beaded cap", "solo": true},
     {"id": "e8-c03", "w": 1042, "h": 1080, "alt": "A Be The Change gift box with a tote bag, sequinned notebook and bottle"},
     {"id": "e8-c04", "w": 1080, "h": 720, "alt": "Guests under the canopy cheer and laugh during the programme"},
