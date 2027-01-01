@@ -6,7 +6,7 @@ export function Sdgs() {
     <section className="wrap section sdg-wrap" aria-labelledby="sdg-h">
       <div className="sdg-head">
         <p className="meta">The Global Goals</p>
-        <h2 data-rise id="sdg-h">Our work serves five of the UN Sustainable Development Goals.</h2>
+        <h2 data-rise id="sdg-h">Our work contributes to five of the UN Sustainable Development Goals.</h2>
       </div>
       <ul className="sdgs">
         {sdgs.map((g, i) => (
