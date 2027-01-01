@@ -18,7 +18,7 @@ export default function Home() {
       <section className="creed wrap">
         <h2 data-rise>We believe impact should start early, in the minds of the next generation, and it should last.</h2>
         <div>
-          <p>Move to Impact gives back to people society too often overlooks. Handing things out is only part of it. We stay in touch with the communities we visit throughout the year.</p>
+          <p>Move to Impact is committed to giving back to communities that are often overlooked. But our work goes beyond giving out essential items. We believe in building lasting relationships and staying connected with the communities we serve throughout the year.</p>
           <p>That is why our first four editions were dedicated to one community, building trust and making an impact that goes beyond a single visit.</p>
           <Link className="more" href="/story/">Read the full story</Link>
         </div>
