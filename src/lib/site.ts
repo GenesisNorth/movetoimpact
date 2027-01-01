@@ -141,7 +141,7 @@ export const tenth = {
 };
 
 export const christmas = [
-  { when: "21 December 2023", figure: "5", unit: "new mothers", text: "In Araromi, Ajegunle, we gave five new mothers baskets of diapers, wipes and baby clothes. Many others received cash gifts. One woman told us she had always watched other people be surprised like this. It was her first time." },
+  { when: "21 December 2023", figure: "5", unit: "new mothers", text: "In Araromi, Ajegunle, we gave five new mothers baskets of diapers, wipes and baby clothes. Many others received cash gifts. One woman told us she had always watched other people being surprised like this. It was her first time." },
   { when: "30 December 2024", figure: "25+", unit: "vehicles fuelled", text: "We stood at an MRS filling station and bought fuel for the motorists who happened to drive in." },
   { when: "23 December 2025", figure: "70+", unit: "people given gas", text: "We did it again at a gas station, paying for the people who came in that day." },
 ];
@@ -232,7 +232,7 @@ export const sdgs = [
   { n: 4, title: "Quality Education", colour: "#C5192D", text: "Everything we do starts here. Scholarships, learning materials, academic competitions, career talks and practical skills, so students stay in school and aim higher." },
   { n: 1, title: "No Poverty", colour: "#E5243B", text: "We pay school bills and support young mothers and families, so a lack of money does not end a child’s education." },
   { n: 5, title: "Gender Equality", colour: "#FF3A21", text: "We work in girls’ schools and with young mothers whose education stopped too early." },
-  { n: 10, title: "Reduced Inequalities", colour: "#DD1367", text: "We go to the communities society too often overlooks, and we keep going back." },
+  { n: 10, title: "Reduced Inequalities", colour: "#DD1367", text: "We go to the communities society too often overlooked, and we keep going back." },
   { n: 17, title: "Partnerships for the Goals", colour: "#19486A", text: "Schools, sponsors, foundations and volunteers work together on every edition." },
 ];
 
