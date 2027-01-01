@@ -31,7 +31,7 @@ export function Give() {
           {presets.map((p) => <button key={p} type="button" aria-pressed={p === amount} onClick={() => setAmount(p)}>{naira(p)}</button>)}
         </div>
         {amount >= MIN
-          ? <a className="btn btn-o" href={whatsappLink(msg)} target="_blank" rel="noreferrer">Give {naira(amount)} on WhatsApp</a>
+          ? <a className="btn btn-o" href={whatsappLink(msg)} target="_blank" rel="noreferrer">Give {naira(amount)}</a>
           : <p className="small">{amount > 0 ? `The minimum gift is ${naira(MIN)}.` : `Enter an amount of ${naira(MIN)} or more to continue.`}</p>}
         <p className="small">This opens a message to our team, who will reply with how to pay. No payment is taken on this website.</p>
         <CurrencyPicker />

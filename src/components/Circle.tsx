@@ -33,7 +33,7 @@ export function Circle() {
             <li key={e.n} data-i={i} data-on={i === at}>
               <p className="meta">{e.when}{"place" in e ? `, ${e.place}` : ""}</p>
               <h3>{e.title}</h3>
-              <p>{e.short}</p>
+              {i < editions.length ? editions[i].body.map((b) => <p key={b}>{b}</p>) : <p>{e.short}</p>}
               {i === 9 && <Link className="btn btn-o" href="/get-involved/">Take your place</Link>}
             </li>
           ))}
