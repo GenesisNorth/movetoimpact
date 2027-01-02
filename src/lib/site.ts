@@ -245,3 +245,17 @@ export const testimonial = {
   poster: "/images/testimonial-2024.webp",
   posterSmall: "/images/testimonial-2024-800.webp",
 };
+
+/** Partners, shown as logos. A `cover` logo fills its card, because its background is part of the brand. */
+export const partners: { name: string; logo: string; cover?: boolean }[] = [
+  { name: "Onkawe Education Foundation", logo: "/images/partners/onkawe.webp" },
+  { name: "Zaimak Prints & Gifts", logo: "/images/partners/zaimak.webp" },
+  { name: "FZ Travel & Tours", logo: "/images/partners/fz-travel.webp", cover: true },
+  { name: "Pawnshop by Bluradish", logo: "/images/partners/pawnshop.webp" },
+  { name: "Busayo Ademuyiwa Foundation", logo: "/images/partners/baf.webp" },
+  { name: "D’Lola’s Drink", logo: "/images/partners/dlolas.webp" },
+  { name: "Zéra", logo: "/images/partners/zera.webp", cover: true },
+  { name: "Bolu’s Place Foundation", logo: "/images/partners/bolus-place.webp" },
+  { name: "iPoint Gadgets", logo: "/images/partners/ipoint.webp" },
+  { name: "Mawena", logo: "/images/partners/mawena.webp" },
+];

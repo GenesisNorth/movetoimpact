@@ -246,3 +246,26 @@ main:has(> .band-teal:last-child) + .footer { background: #fff; }
 .fx-pick label { font-weight: 600; font-size: .95rem; }
 .fx-pick select { min-height: 46px; padding: 8px 40px 8px 16px; border: 2px solid var(--ink); border-radius: 99px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23041e21' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center; appearance: none; font: 500 1rem var(--text); cursor: pointer; }
 .fx-pick .small a { color: inherit; }
+
+/* Partners */
+.partners-head { display: grid; gap: 16px; max-width: 760px; margin-bottom: clamp(40px, 6vw, 72px); }
+.partners-head .meta { color: var(--ember); letter-spacing: .08em; text-transform: uppercase; }
+.partners-head h2 { max-width: 18ch; }
+.partners-head p:not(.meta) { color: var(--muted); font-size: 1.1rem; max-width: 52ch; }
+.partners { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 20px); }
+.partner { position: relative; aspect-ratio: 4 / 3; border-radius: 22px; background: #f2f7f7; display: grid; place-items: center; overflow: hidden;
+  transition: transform .6s var(--out), box-shadow .6s var(--out), background-color .4s; }
+.partner::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px rgb(4 30 33 / .06); pointer-events: none; }
+.partner img { max-width: 66%; max-height: 50%; width: auto; height: auto; object-fit: contain; transition: transform .6s var(--out); }
+.partner-cover img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; }
+.partners .partner { opacity: 0; transform: translateY(28px); }
+.partners[data-in=true] .partner { opacity: 1; transform: none; transition: opacity .9s var(--out) calc(var(--i) * 60ms), transform .9s var(--out) calc(var(--i) * 60ms), box-shadow .6s var(--out), background-color .4s; }
+@media (hover: hover) {
+  .partners[data-in=true] .partner:hover { transform: translateY(-6px); background: #fff; box-shadow: 0 28px 50px -28px rgb(4 30 33 / .4); transition-delay: 0s; }
+  .partner:hover img { transform: scale(1.05); }
+}
+@media (max-width: 820px) {
+  .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .partner { border-radius: 18px; } .partner:not(.partner-cover) img { max-width: 70%; max-height: 52%; }
+}
+@media (prefers-reduced-motion: reduce) { .partners .partner { opacity: 1; transform: none; } }
